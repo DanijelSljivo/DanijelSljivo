@@ -63,6 +63,7 @@ Das Swiss AI Toolkit ist offen für Beiträge: neue Helvetismen für das Lexikon
 
 ## Kontakt und Vernetzung
 
+- LinkedIn: [linkedin.com/in/danijel-sljivo](https://www.linkedin.com/in/danijel-sljivo/)
 - Fragen, Ideen und Fehlermeldungen: [Issues im Swiss AI Toolkit](https://github.com/DanijelSljivo/swiss-ai-toolkit/issues)
 - Neue Projekte verfolgen: diesem GitHub-Profil folgen
 
